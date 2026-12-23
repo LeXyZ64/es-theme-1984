@@ -1,6 +1,4 @@
-# es-theme-1984
-1984 — Minimalist Synthwave Theme for EmulationStation (R36S / 4:3 Handhelds)
-
+# 1984 — Minimalist Synthwave Theme for EmulationStation (R36S / 4:3 Handhelds)
 1984 is a lightweight, high-contrast 1980s synthwave theme designed specifically for 4:3 handhelds (640×480 screens like the R36S running ArkOS / ArkOS4Clone).
 Built as a streamlined, single-mode evolution of RetroDark, 1984 strips away bloated assets and cluttered box-art panes in favor of razor-sharp typography, full-screen outrun artwork, and instant responsiveness—weighing in at roughly 20 MB (down from 400+ MB heavy themes).
 
