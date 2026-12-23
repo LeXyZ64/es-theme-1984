@@ -5,11 +5,16 @@ Built as a streamlined, single-mode evolution of RetroDark, 1984 strips away blo
 ✨ Features
 
 • Unified Single-Mode Layout: Consistent, full-width centered game lists across Basic, Detailed, Video, and Automatic view styles—ideal for PortMaster and unscraped ROM libraries with zero empty art boxes.
+
 • Crisp Geometric Typography: Powered by Orbitron Bold across the system carousel, 11-row game list, status bar, and options menus for effortless readability on 3.5-inch IPS displays.
+
 • Balanced Synthwave Contrast: Full-brightness outrun mountain & grid wallpaper on the system carousel, transitioning into a subtly dimmed (~25%) backdrop in the game list so pure white titles and electric cyan (#00F0FF) highlights pop cleanly over the neon horizon.
+
 • High-Contrast Pop-Up Menus: Solid deep-purple (#140628) Start and Options dialogs with glowing cyan headers and dark-on-cyan active bars so background text never bleeds through.
+
 • Ultra-Lightweight Footprint: Uses crisp vector .svg system logos and minimal shared assets for near-instant loading on 1 GB RAM devices.
-• Custom Retro Audio: Includes subtle synth navigation sound effects (Move.wav).
+
+• Custom Retro Audio: Includes subtle synth navigation sound effects.
 
 📸 Screenshots
 
